@@ -17,3 +17,22 @@ Se deberán crear los test correspondientes
 Crear un método en la clase DecimalCollection que sea capaz de buscar el menor decimal
 
 Se deberán crear los test correspondientes
+
+## Método para saber si es mayor el numerador
+
+Crear método que devuelva un booleano en la clase FRACTION. Devuelve true si es mayor el numerador
+
+Se deberán crear los test correspondientes
+
+
+## Método para poder sumar dos fraciones
+
+Crear método en la clase FRACTION que sea capaz de sumar dos fracciones que serán pasadas por parámetros.
+
+Se deberán crear los test correspondientes
+
+## Método para multiplicar fracciones
+
+Crear método en la clase FRACTION que sea capaz de multiplicar dos fracciones pasadas por parámetros.
+
+Se deberán crear los test correspondientes
